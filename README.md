@@ -1,6 +1,6 @@
 ![Bonjour, moi c’est Flanord NZIENGUI — Tech Lead PHP / Symfony](assets/banniere.webp)
 
-Je développe en **PHP depuis plus de 8 ans**. Chez **Inetum**, j’ai encadré une équipe de **6 développeurs** sur des projets Symfony, de la conception des API au suivi en production.
+Je suis **lead developer** et je développe en **PHP depuis plus de 8 ans**. J’ai déjà encadré une équipe de **plus de 5 développeurs**.
 
 Je crée aussi des applications web et mobiles. Avec **Ludgere**, un technicien qui intervient dans un sous-sol sans réseau peut faire signer son rapport sur place. L’application le transmet dès que la connexion revient.
 
