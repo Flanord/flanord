@@ -1,8 +1,8 @@
-![Bonjour, moi c’est Flanord NZIENGUI — Tech Lead PHP / Symfony](assets/banniere.webp)
+![Bonjour, moi c’est Flanord NZIENGUI — Lead Developer PHP / Symfony](assets/banniere.webp)
 
-Je suis **lead developer** et je développe en **PHP depuis plus de 8 ans**. J’ai déjà encadré une équipe de **plus de 5 développeurs**.
+Je suis **lead developer**, spécialisé en **PHP et Symfony**, avec **plus de 8 ans d’expérience**. J’ai déjà encadré une équipe de **plus de 5 développeurs**.
 
-Je crée aussi des applications web et mobiles. Avec **Ludgere**, un technicien qui intervient dans un sous-sol sans réseau peut faire signer son rapport sur place. L’application le transmet dès que la connexion revient.
+Je conçois également des applications web et mobiles. Avec **Ludgere**, par exemple, un technicien peut faire signer son rapport d’intervention sur place, même sans réseau. L’application le transmet dès que la connexion est rétablie.
 
 ## Mes applications
 
@@ -17,7 +17,7 @@ Je crée aussi des applications web et mobiles. Avec **Ludgere**, un technicien 
   <a href="https://apps.apple.com/fr/developer/flanord-nziengui/id1875401977"><strong>Voir mes applications sur l’App Store</strong></a>
 </p>
 
-## Mes outils de développement
+## Mes compétences techniques
 
 ### Back-end et API
 
@@ -41,7 +41,7 @@ Je crée aussi des applications web et mobiles. Avec **Ludgere**, un technicien 
 
 ### Intelligence artificielle
 
-J’utilise **Claude** et **Codex** pour développer, et je crée des **skills** et des **agents** adaptés à mes projets.
+J’utilise **Claude** et **Codex** dans mon travail de développement. Je crée également des **skills** et des **agents** adaptés aux besoins de mes projets.
 
 ![Claude](assets/badges/claude.svg)
 ![Codex](assets/badges/codex.svg)
@@ -74,11 +74,11 @@ J’utilise **Claude** et **Codex** pour développer, et je crée des **skills**
 ![Grafana](assets/badges/grafana.svg)
 
 <details>
-<summary><strong>Trois missions techniques en détail</strong></summary>
+<summary><strong>Exemples de missions réalisées</strong></summary>
 
-- **Services publics** — J’ai intégré l’authentification unique avec Keycloak et accompagné une équipe PHP dans les revues de code, les tests et les mises en production.
-- **Assurance vie** — J’ai fait évoluer les outils des conseillers pour la gestion des contrats et des clauses bénéficiaires, avec Symfony, Angular et des API REST et SOAP.
-- **Formation en ligne** — J’ai travaillé sur la refonte de Moodle, automatisé les déploiements avec GitLab CI et déployé les conteneurs sur Kubernetes.
+- **Services publics** : j’ai intégré l’authentification unique avec Keycloak et accompagné une équipe PHP dans les revues de code, les tests et les mises en production.
+- **Assurance vie** : j’ai fait évoluer les outils des conseillers pour la gestion des contrats et des clauses bénéficiaires, avec Symfony, Angular et des API REST et SOAP.
+- **Formation en ligne** : j’ai participé à la refonte d’une plateforme Moodle, automatisé les déploiements avec GitLab CI et déployé les conteneurs sur Kubernetes.
 
 </details>
 
