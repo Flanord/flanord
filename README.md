@@ -25,6 +25,9 @@ Je crée aussi des applications web et mobiles. Avec **Ludgere**, un technicien 
 ![Symfony](assets/badges/symfony.svg)
 ![Laravel](assets/badges/laravel.svg)
 ![API Platform](assets/badges/api-platform.svg)
+![API Python](assets/badges/api-python.svg)
+![Java](assets/badges/java.svg)
+![Spring](assets/badges/spring.svg)
 ![Keycloak](assets/badges/keycloak.svg)
 
 ### Web et mobile
@@ -35,6 +38,15 @@ Je crée aussi des applications web et mobiles. Avec **Ludgere**, un technicien 
 ![Angular](assets/badges/angular.svg)
 ![React Native](assets/badges/react-native.svg)
 ![Flutter](assets/badges/flutter.svg)
+
+### Intelligence artificielle
+
+J’utilise **Claude** et **Codex** pour développer, et je crée des **skills** et des **agents** adaptés à mes projets.
+
+![Claude](assets/badges/claude.svg)
+![Codex](assets/badges/codex.svg)
+![Skills](assets/badges/skills.svg)
+![Agents IA](assets/badges/agents-ia.svg)
 
 ### Données et SQL
 
