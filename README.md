@@ -48,6 +48,8 @@ J’utilise **Claude** et **Codex** dans mon travail de développement. Je crée
 ![Skills](assets/badges/skills.svg)
 ![Agents IA](assets/badges/agents-ia.svg)
 
+**[Découvrir mes agents Claude Code](https://github.com/Flanord/agents-claude-code)** : six agents en français pour les projets PHP et Symfony, accompagnés d’une sélection de 30 outils.
+
 ### Données et SQL
 
 ![PostgreSQL](assets/badges/postgresql.svg)
